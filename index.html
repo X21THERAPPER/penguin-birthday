@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday, Penguin!</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="card-container">
+        <div class="card">
+            
+            <div class="card-face card-front">
+                <div class="front-photo-container" aria-hidden="true">
+                    <img src="front-photo.avif" alt="Front photo" class="front-photo">
+                </div>
+                <h1>Happy Birthday, Penguin! 🐧</h1>
+                <p>Click the button to open your special surprise...</p>
+                <button id="open-card-btn">Open Card</button>
+            </div>
+
+            <div class="card-face card-back">
+
+                <div class="card-content-scrollable">
+                    
+                    <div class="top-section">
+                        <div class="profile-photo-container">
+                            <img src="your pic.jpg" alt="A photo of her" class="profile-photo">
+                        </div>
+                        
+                        <div class="message-section">
+                            <h2>Princess,</h2>
+                            <p>
+                                Happy Birthday to the most beautiful, wonderful, unique, amazing, and penguin-tastic 🐧 person I know. 
+                                May your day be filled with joy, laughter, and endless fish..just kidding!.
+                                Hope you have a blast and make unforgettable memories 💘.
+                            </p>
+                            <p>Here's a look back at some favorite memories and moments.</p>
+                        </div>
+                       
+                    </div>
+
+                      <div class="music-player">
+                    <h3>Birthday Tune</h3>
+                    <audio id="birthday-song" src="birthday-tune.mp3" loop></audio>
+                    <div class="controls">
+                        <button onclick="playMusic()">▶️ Play</button>
+                        <button onclick="pauseMusic()">⏸️ Pause</button>
+                        <button onclick="stopMusic()">⏹️ Stop</button>
+                    </div>
+                </div>
+
+                    <section class="photo-memory-section">
+                        <h3>A Favorite Memory</h3>
+                        <img src="Favorite.jpg" alt="My favorite photo of her" class="favorite-photo">
+                        <p class="photo-caption">
+                            This is my absolute favorite photo of you because it perfectly captures your infectious smile 
+                            and the sheer joy you bring into every room. A truly beautiful moment. "if i perish i perish😂"
+                        </p>
+                    </section>
+
+                    <section class="video-section">
+                        <h3>Some Special Videos</h3>
+                        
+                        <div class="video-item">
+                            <h4>🙈: Happy birthday</h4>
+                            <video id="video1" src="happy-birthday.mp4" poster="video1-preview.jpg"></video>
+                            <div class="video-controls">
+                                <button onclick="playVideo('video1')">▶️ Play</button>
+                                <button onclick="pauseVideo('video1')">⏸️ Pause</button>
+                                <button onclick="stopVideo('video1')">⏹️ Stop</button>
+                            </div>
+                            <p class="video-message">Sorry i just had to do it 😂</p>
+                        </div>
+
+                        <div class="video-item">
+                            <h4>😭: The Dancer</h4>
+                            <video id="video2" src="This no lol.mp4" poster="video2-preview.jpg"></video>
+                            <div class="video-controls">
+                                <button onclick="playVideo('video2')">▶️ Play</button>
+                                <button onclick="pauseVideo('video2')">⏸️ Pause</button>
+                                <button onclick="stopVideo('video2')">⏹️ Stop</button>
+                            </div>
+                            <p class="video-message">As we turn a year older princess, this no😭.</p>
+                            <p>Just kidding, this is one of my favorites things about you, youre unique😊</p>
+                        </div>
+
+                        <div class="video-item">
+                            <h4>🥂: The Talent</h4>
+                            <video id="video3" src="the talent.mp4" poster="video3-preview.jpg"></video>
+                            <div class="video-controls">
+                                <button onclick="playVideo('video3')">▶️ Play</button>
+                                <button onclick="pauseVideo('video3')">⏸️ Pause</button>
+                                <button onclick="stopVideo('video3')">⏹️ Stop</button>
+                            </div>
+                            <p class="video-message">This is a reminder of your incredible talent! It inspires me every time I watch it. Never stop creating.</p>
+                        </div>
+
+                        <div class="video-item">
+                            <h4>🥺: Dedication</h4>
+                            <video id="video4" src="dedication.mp4" poster="video3-preview.jpg"></video>
+                            <div class="video-controls">
+                                <button onclick="playVideo('video4')">▶️ Play</button>
+                                <button onclick="pauseVideo('video4')">⏸️ Pause</button>
+                                <button onclick="stopVideo('video4')">⏹️ Stop</button>
+                            </div>
+                            <p class="video-message">A special song for a special someone with a special place in my heart🥰</p>
+                        </div>
+
+                    </section>
+                    <section class="photo-memory-section">
+                        <h3>That Smile🫠</h3>
+                        <img src="Chrismas.jpg" alt="My favorite photo of her" class="favorite-photo">
+                        <p class="photo-caption">
+                            A photo of you to show Santa exactly what i want for christmas🎅  🏿
+                        </p>
+                    </section>
+                    
+                    <button id="close-card-btn" class="close-btn">Close Card</button>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
